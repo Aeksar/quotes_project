@@ -1,0 +1,10 @@
+<h2>Топ-10 цитат</h2>
+<ol>
+    {% for q in quotes %}
+        <li>
+            {{ q.text }} ({{ q.likes }} 👍 / {{ q.dislikes }} 👎)
+            — <i>{{ q.source }}</i>
+        </li>
+    {% endfor %}
+</ol>
+<a href="{% url 'random_quote' %}">Назад</a>
